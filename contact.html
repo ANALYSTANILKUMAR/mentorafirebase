@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Mentora | Contact</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="courses.html">Courses</a>
+      <a href="videos.html">Sample Videos</a>
+      <a href="about.html">About Us</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <section class="container">
+    <div class="contact-box">
+      <h2>Contact / Enquiry</h2>
+      <form id="contactForm">
+        <input type="text" name="name" placeholder="Your Name" required>
+        <input type="email" name="email" placeholder="Your Email" required>
+        <input type="text" name="phone" placeholder="Your Phone">
+        <select name="course" required>
+          <option value="">Select Course</option>
+          <option value="Data Analytics">Data Analytics</option>
+          <option value="Testing Full Stack">Testing Full Stack</option>
+          <option value="Python">Python</option>
+          <option value="Java">Java</option>
+        </select>
+        <textarea name="message" rows="4" placeholder="Your Message"></textarea>
+        <button type="submit">Submit Enquiry</button>
+      </form>
+    </div>
+  </section>
+
+  <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+  <script src="js/main.js"></script>
+
+  <footer>© 2026 Mentora | All Rights Reserved</footer>
+</body>
+</html>
